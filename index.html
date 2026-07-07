@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Untuk Kamu, Yang Sudah Pulang</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="style.css" rel="stylesheet" />
+<script src="script.js" defer></script>   
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,450;0,9..144,600;1,9..144,450;1,9..144,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<div id="sky"></div>
+
+<section id="hero">
+  <span class="eyebrow">surat balasan, dari aku</span>
+  <svg class="bloom" viewBox="0 0 100 100">
+    <path d="M50 50 C50 30, 30 20, 50 5 C70 20, 50 30, 50 50" />
+    <path d="M50 50 C70 50, 80 30, 95 50 C80 70, 70 50, 50 50" />
+    <path d="M50 50 C50 70, 70 80, 50 95 C30 80, 50 70, 50 50" />
+    <path d="M50 50 C30 50, 20 70, 5 50 C20 30, 30 50, 50 50" />
+    <circle cx="50" cy="50" r="6"/>
+  </svg>
+  <h1>Kamu <em>pulang</em>,<br>dan aku bersyukur.</h1>
+  <p class="sub">Halaman ini kebalikan dari yang kemarin. Kalau yang itu aku tulis buat pamit, yang ini aku tulis buat bilang: makasih udah balik, dan aku beneran mau kita coba lagi.</p>
+  <button id="open-btn" onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">Baca Suratnya</button>
+  <div class="scroll-cue">scroll pelan-pelan ya</div>
+</section>
+
+<section id="letter">
+  <div class="letter-wrap">
+    <div class="tape"></div>
+    <div class="letter-card">
+      <svg class="corner-flower tl" viewBox="0 0 60 60"><path d="M30 30 C30 18,18 12,30 4 C42 12,30 18,30 30"/><path d="M30 30 C42 30,48 18,56 30 C48 42,42 30,30 30"/><circle cx="30" cy="30" r="3.5"/></svg>
+      <svg class="corner-flower br" viewBox="0 0 60 60"><path d="M30 30 C30 18,18 12,30 4 C42 12,30 18,30 30"/><path d="M30 30 C42 30,48 18,56 30 C48 42,42 30,30 30"/><circle cx="30" cy="30" r="3.5"/></svg>
+
+      <div class="letter-to">Untuk <span id="nama-tag">Sayang</span>,</div>
+      <!-- EDIT: ganti "Sayang" di atas (id="nama-tag") dan di seluruh teks dengan nama panggilan dia -->
+      <div class="letter-body">
+        <p>Aku baca pesan kamu berkali-kali. Yang minta maaf itu. akuu nangiss tdi, maaaff yaa sayangg, akuu bersyukurrr punyaa kamuu, aku ngerti itu cara kamu nunjukkin kalau hubungan ini masih penting buat kamu. Dan itu cukup buat aku mau coba lagi.</p>
+
+        <p>Aku juga mau jujur: aku bukan nggak pernah salah. Waktu itu aku juga capek, dan caraku nyampein sesuatu kadang nyakitin, padahal maksudnya nggak gitu. Jadi anggap ini permintaan maaf dari dua arah — bukan cuma kamu yang harus berubah, aku juga.</p>
+
+        <span class="edit-marker">I love every little thing about you</span>
+        <p><em>, akuu sukaa sayangg manjaa, sayangg ciuminn akuu, sayangg mauu dngerinn akuuu, hal hal kecill aja masih nempel di kepala aku sampai sekarang.</em></p>
+
+        <p>Aku nggak mau kita balikan terus ngulang pola yang sama. Aku mau kita belajar dari yang kemarin - kalau ada yang capek, ngomong dari awal, jangan dipendam sampe meledak(aku contohnya). Kalau ada yang kurang dimengerti tanyaa dluu yaa sayangg, jangan langsngg berasumsii, dannn nge cutt cara untukk komunikasii kayaa call atauu apapunn ituu, pleasee yaa sayangg.</p>
+
+        <span class="edit-marker">akuu harapp sayangg mauu teruss untukk berubahh barengg akuu yaa sayangg</span>
+        <p><em>jangann pernahh sakitinn dirii sayangg yaa , jangann lakuinn ituu lagii okeeyyy? sellauu ingett jalann pulangg yaa sayangg, allahh, ingett allahh selaluu sayangg
+            kitaa samaa samaa muhasasbahh dirii kitaaa
+        </em></p>
+
+        <p>Yang jelas, aku nggak nyesel kita coba lagi. <strong>Kamu tetap pilihan aku — bukan karena nggak ada pilihan lain, tapi karena aku emang milih kamu, lagi dan lagi.</strong></p>
+      </div>
+      <div class="letter-sign">makasih udah balik, sayang. i love youu so muchh</div>
+    </div>
+  </div>
+</section>
+
+<section id="reasons">
+  <h2>Kenapa aku milih coba lagi</h2>
+  <p class="sub">klik kartunya satu-satu</p>
+  <div class="cards">
+    <div class="card" onclick="this.classList.toggle('flipped')">
+      <div class="card-inner">
+        <div class="card-face card-front">01 — karena kamu berani minta maaf</div>
+        <div class="card-face card-back">Nggak semua orang cukup berani buat ngaku salah duluan. Itu bukan hal kecil buat aku.</div>
+      </div>
+    </div>
+    <div class="card" onclick="this.classList.toggle('flipped')">
+      <div class="card-inner">
+        <div class="card-face card-front">02 — karena capeknya sepadan</div>
+        <div class="card-face card-back">Semua hubungan capek. Tapi capek sama kamu, aku masih mau jalanin.</div>
+      </div>
+    </div>
+    <div class="card" onclick="this.classList.toggle('flipped')">
+      <div class="card-inner">
+        <div class="card-face card-front">03 — karena karena kmu nunjukin klo kmu beneran mau</div>
+        <div class="card-face card-back">nggaa semuaa orang bisaa mauu nunjukkin kemauan untukk lanjutt sayangg, makasih yaa sayangg</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="hug">
+  <h2>Satu pelukan virtual?</h2>
+  <p>nggak bisa gantiin yang beneran, tapi buat sekarang, ini dulu ya.</p>
+  <button id="hug-btn" onclick="sendHearts()">Peluk Aku</button>
+</section>
+
+<section id="closing">
+  <svg class="mark-flower" viewBox="0 0 60 60"><path d="M30 30 C30 18,18 12,30 4 C42 12,30 18,30 30"/><path d="M30 30 C42 30,48 18,56 30 C48 42,42 30,30 30"/><path d="M30 30 C30 42,42 48,30 56 C18 48,30 42,30 30"/><path d="M30 30 C18 30,12 42,4 30 C12 18,18 30,30 30"/><circle cx="30" cy="30" r="3.5"/></svg>
+  <p class="quote">"makasih udah jadi rumah aku lagi. kali ini, mari kita jaga sama-sama."</p>
+  <p class="from">— dari aku, buat kamu</p>
+</section>
+
+<footer>ditulis setelah kita balikan, dengan lega dan syukur</footer>
+
+
+</body>
+</html>
